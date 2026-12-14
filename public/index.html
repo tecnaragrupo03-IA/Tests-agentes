@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WebAInstance · Pide tu web</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script type="module" src="/js/escenas.js"></script>
+  <script type="module" src="/js/demo.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <a class="logo" href="/" aria-current="page">WebAInstance</a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="/agentes">Agentes</a></li>
+        <li><a href="/servicios">Servicios</a></li>
+        <li><a href="/nosotros">Nosotros</a></li>
+        <li><a href="/contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contenido">
+    <h1>Pide tu web y verás cómo se monta</h1>
+    <p class="lead">Describe tu negocio. Tres agentes trabajan en su oficina y te enseñan una web de muestra en segundos.</p>
+
+    <figure class="escena">
+      <canvas data-escena="oficina" role="img" aria-label="Oficina en pixel art con los tres agentes tecleando en sus mesas: el investigador, el desarrollador de back-end y el de front-end."></canvas>
+      <figcaption><button type="button" id="pausa-animacion" class="secundario">Pausar animación</button></figcaption>
+    </figure>
+
+    <p class="aviso-simulacion">Demo simulada con datos ficticios: no hay IA real ni se envía nada a ningún servidor de pago.</p>
+
+    <section class="panel" aria-labelledby="titulo-peticion">
+      <h2 id="titulo-peticion">Tu petición</h2>
+      <form id="peticion" method="post">
+        <div class="campo">
+          <label for="texto">Describe la web que quieres (obligatorio)</label>
+          <textarea id="texto" name="texto" required maxlength="300" aria-describedby="ayuda error"></textarea>
+          <p id="error" class="error"></p>
+        </div>
+        <button type="submit">Crear mi web</button>
+      </form>
+    </section>
+
+    <p id="estado" role="status"></p>
+    <ol id="pasos" class="pasos"></ol>
+
+    <section id="vista" aria-labelledby="titulo-vista" hidden>
+      <h2 id="titulo-vista">Vista previa</h2>
+      <iframe id="marco" sandbox="" title="Vista previa de la web generada"></iframe>
+    </section>
+  </main>
+  <footer class="pie"><p>WebAInstance · demo simulada con datos ficticios.</p></footer>
+</body>
+</html>

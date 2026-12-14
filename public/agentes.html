@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agentes · WebAInstance</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script type="module" src="/js/escenas.js"></script>
+  <script type="module" src="/js/agentes.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <a class="logo" href="/">WebAInstance</a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="/agentes" aria-current="page">Agentes</a></li>
+        <li><a href="/servicios">Servicios</a></li>
+        <li><a href="/nosotros">Nosotros</a></li>
+        <li><a href="/contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contenido">
+    <h1>Los tres agentes de la oficina</h1>
+    <p class="lead">Cada uno tiene su puesto y su trabajo. Tu petición pasa de mesa en mesa hasta convertirse en una web.</p>
+    <p class="aviso-simulacion">En esta demo los agentes son una simulación con datos ficticios: no hay IA real detrás.</p>
+
+    <section class="simulacion" aria-labelledby="titulo-sala">
+      <h2 id="titulo-sala">La oficina en acción</h2>
+      <p>Pulsa el botón y mira cómo los tres agentes resuelven un encargo de ejemplo: se reúnen, van a por lo que necesitan, trabajan en su mesa y se pasan el trabajo.</p>
+      <figure class="escena">
+        <div class="sala">
+          <canvas id="sala" role="img" aria-label="Oficina de WebAInstance: tres mesas con ordenador, una estantería, un servidor, un caballete, una mesa de reuniones y una zona de descanso con sofás. Los tres agentes se mueven por ella mientras trabajan."></canvas>
+          <div aria-hidden="true">
+            <p class="bocadillo" data-bocadillo="mesa" hidden></p>
+            <p class="bocadillo bocadillo-investigador" data-bocadillo="investigador" hidden></p>
+            <p class="bocadillo bocadillo-backend" data-bocadillo="backend" hidden></p>
+            <p class="bocadillo bocadillo-frontend" data-bocadillo="frontend" hidden></p>
+          </div>
+        </div>
+      </figure>
+      <p><button type="button" id="simular">Ver a los agentes en acción</button></p>
+      <p id="estado-simulacion" role="status"></p>
+      <ol id="registro" class="pasos"></ol>
+    </section>
+
+    <button type="button" id="pausa-animacion" class="secundario">Pausar animación</button>
+
+    <article class="agente agente-investigador">
+      <figure class="escena">
+        <canvas data-escena="investigador" role="img" aria-label="Sala del investigador: un escritorio con un ordenador que muestra una búsqueda, una lupa, papeles y una taza; estanterías con libros en la pared. El investigador teclea sentado en una silla verde."></canvas>
+      </figure>
+      <div>
+        <p class="rol">Investigador</p>
+        <h2>Lee tu petición y prepara el terreno</h2>
+        <p>Detecta qué tipo de web quieres y propone las secciones y el contenido de partida.</p>
+        <p class="entrega"><strong>Entrega:</strong> un resumen con el tipo de web y las secciones propuestas.</p>
+      </div>
+    </article>
+
+    <article class="agente agente-backend">
+      <figure class="escena">
+        <canvas data-escena="backend" role="img" aria-label="Sala del desarrollador de back-end: cuatro armarios de servidores con luces parpadeantes y un escritorio con un ordenador que muestra una terminal verde. El desarrollador teclea con un gorro amarillo en una silla azul."></canvas>
+      </figure>
+      <div>
+        <p class="rol">Desarrollador de back-end</p>
+        <h2>Convierte la propuesta en datos</h2>
+        <p>Ordena las secciones y los elementos de ejemplo, y guarda tu petición tal cual.</p>
+        <p class="entrega"><strong>Entrega:</strong> un JSON con los datos de la web.</p>
+      </div>
+    </article>
+
+    <article class="agente agente-frontend">
+      <figure class="escena">
+        <canvas data-escena="frontend" role="img" aria-label="Sala del desarrollador de front-end: una paleta de colores y cuadros abstractos en la pared, un caballete con un lienzo y un escritorio con un ordenador que muestra un diseño de bloques de colores. El desarrollador teclea en una silla rosa."></canvas>
+      </figure>
+      <div>
+        <p class="rol">Desarrollador de front-end</p>
+        <h2>Monta la página que ves</h2>
+        <p>Usa esos datos para construir el menú, las tarjetas y tu texto, con sus colores.</p>
+        <p class="entrega"><strong>Entrega:</strong> la página que aparece en la vista previa.</p>
+      </div>
+    </article>
+  </main>
+  <footer class="pie"><p>WebAInstance · demo simulada con datos ficticios.</p></footer>
+</body>
+</html>

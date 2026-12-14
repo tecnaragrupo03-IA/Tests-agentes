@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto · WebAInstance</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script type="module" src="/js/contacto.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <a class="logo" href="/">WebAInstance</a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="/agentes">Agentes</a></li>
+        <li><a href="/servicios">Servicios</a></li>
+        <li><a href="/nosotros">Nosotros</a></li>
+        <li><a href="/contacto" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contenido">
+    <h1>Escríbenos</h1>
+    <p class="aviso-simulacion">Es una demo: este formulario no envía nada a ningún sitio.</p>
+    <section class="panel" aria-labelledby="titulo-contacto">
+      <h2 id="titulo-contacto">Tu mensaje</h2>
+      <form id="contacto" method="post">
+        <div class="campo">
+          <label for="nombre">Nombre (obligatorio)</label>
+          <input id="nombre" name="nombre" autocomplete="name" required maxlength="100">
+        </div>
+        <div class="campo">
+          <label for="correo">Correo electrónico (obligatorio)</label>
+          <input id="correo" name="correo" type="email" autocomplete="email" required maxlength="100">
+        </div>
+        <div class="campo">
+          <label for="mensaje">Mensaje (obligatorio)</label>
+          <textarea id="mensaje" name="mensaje" required maxlength="500"></textarea>
+        </div>
+        <button type="submit">Enviar mensaje</button>
+        <p id="estado" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="pie"><p>WebAInstance · demo simulada con datos ficticios.</p></footer>
+</body>
+</html>

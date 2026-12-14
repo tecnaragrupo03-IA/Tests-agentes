@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nosotros · WebAInstance</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script type="module" src="/js/escenas.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <a class="logo" href="/">WebAInstance</a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="/agentes">Agentes</a></li>
+        <li><a href="/servicios">Servicios</a></li>
+        <li><a href="/nosotros" aria-current="page">Nosotros</a></li>
+        <li><a href="/contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contenido">
+    <h1>Una oficina pequeña con tres agentes</h1>
+    <p class="aviso-simulacion">Texto de relleno para la demo.</p>
+
+    <figure class="escena">
+      <canvas data-escena="oficina" role="img" aria-label="Oficina en pixel art con los tres agentes tecleando en sus mesas."></canvas>
+      <figcaption><button type="button" id="pausa-animacion" class="secundario">Pausar animación</button></figcaption>
+    </figure>
+
+    <section class="panel">
+      <p>WebAInstance es una startup que imagina un futuro en el que pedir una web sea tan fácil como describirla. Esta demo enseña la idea con tres agentes simulados y datos ficticios.</p>
+      <p>Todo lo que ves aquí es un prototipo: no hay IA real, ni cuentas, ni cobros.</p>
+    </section>
+  </main>
+  <footer class="pie"><p>WebAInstance · demo simulada con datos ficticios.</p></footer>
+</body>
+</html>
