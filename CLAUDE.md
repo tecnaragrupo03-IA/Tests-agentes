@@ -12,3 +12,4 @@ Una web con demo **simulada**: datos ficticios, sin API de pago ni IA real. La d
 - Sin dependencias: Node estándar, HTML, CSS y JavaScript nativos.
 - La web debe decir claramente que la demo es una simulación.
 - Cada agente termina con: Resumen, Resultado, Obstáculos encontrados.
+- Al evaluar, un mismo comportamiento recibe el mismo veredicto en todas las tandas; si cambias de criterio, reevalúa todas y recalcula los totales.
